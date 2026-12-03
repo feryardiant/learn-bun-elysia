@@ -46,7 +46,7 @@
     "@biomejs/biome": "^2.6.8",
     "@opentelemetry/api": "^1.10.0",
     "@tsconfig/bun": "^1.0.12",
-    "@types/bun": "1.4.2",
+    "@types/bun": "1.4.5",
     "@types/k6": "^2.3.1",
     "@types/nodemailer": "^8.0.2",
     "drizzle-kit": "1.0.0-rc.5",
